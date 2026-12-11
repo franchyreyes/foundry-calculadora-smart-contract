@@ -2,9 +2,7 @@
 
 pragma solidity 0.8.30;
 
-
 contract Calculadora {
-
     uint256 public resultado;
     address public owner;
 
